@@ -1,0 +1,16 @@
+{
+  "name": "СберТренажёр — подготовка к собеседованию аналитика",
+  "short_name": "СберТренажёр",
+  "description": "Квиз по банковским продуктам, аналитике, SQL и Python с разбором каждого вопроса.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#149146",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

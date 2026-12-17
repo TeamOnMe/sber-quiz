@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>СберТренажёр — подготовка к собеседованию аналитика</title>
+<meta name="description" content="Квиз-тренажёр по банковским продуктам, аналитике, SQL и Python: подготовка к собеседованию аналитика с разбором каждого вопроса.">
+<meta name="theme-color" content="#149146">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <img class="logo" src="icon.svg" alt="СберТренажёр" width="44" height="44">
+    <div>
+      <h1>СберТренажёр</h1>
+      <p class="sub">Подготовка к собеседованию аналитика</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ГЛАВНАЯ -->
+  <section id="scr-home" class="scr">
+    <div class="card intro">
+      <p>Выберите тему и пройдите квиз из <b>10 вопросов</b>. После каждого ответа — разбор: не просто «верно/неверно», а почему именно так.</p>
+    </div>
+    <h2 class="sec">Тема</h2>
+    <div class="topics" id="topics"></div>
+    <p class="note" id="bank-note"></p>
+  </section>
+
+  <!-- КВИЗ -->
+  <section id="scr-quiz" class="scr" hidden>
+    <div class="quiz-top">
+      <span class="badge" id="q-topic"></span>
+      <span class="prog" id="q-prog"></span>
+    </div>
+    <div class="card q-card">
+      <h2 class="q-text" id="q-text"></h2>
+      <div class="opts" id="q-opts"></div>
+      <div class="expl" id="q-expl" hidden>
+        <div class="expl-title">Разбор</div>
+        <p id="q-expl-text"></p>
+      </div>
+    </div>
+    <button class="btn btn-primary btn-next" id="btn-next" hidden>Дальше</button>
+  </section>
+
+  <!-- РЕЗУЛЬТАТЫ -->
+  <section id="scr-results" class="scr" hidden>
+    <div class="card res-card">
+      <div class="res-title">Результат</div>
+      <div class="res-score" id="res-score"></div>
+      <div class="res-msg" id="res-msg"></div>
+    </div>
+    <div id="res-review"></div>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="btn-again">Пройти ещё раз</button>
+      <button class="btn btn-ghost" id="btn-home">Выбрать тему</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <p>Учебный проект для подготовки к собеседованию. Не связан с ПАО «Сбербанк».</p>
+</footer>
+
+<script src="questions.js?v=1"></script>
+<script src="app.js?v=1"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); });
+}
+</script>
+</body>
+</html>

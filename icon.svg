@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#149146"/>
+  <g fill="#ffffff">
+    <!-- шапочка выпускника -->
+    <path d="M256 150 80 222l176 72 176-72-176-72z"/>
+    <path d="M150 268v78c0 34 47 62 106 62s106-28 106-62v-78l-106 43-106-43z"/>
+    <rect x="418" y="230" width="16" height="112" rx="8"/>
+    <circle cx="426" cy="356" r="18"/>
+  </g>
+</svg>
